@@ -1,2 +1,2 @@
-# conversi-n-de-temperatura-
+# conversion-de-temperatura-
 programar python para convertir grados centigrados  a grados fahrenheit
